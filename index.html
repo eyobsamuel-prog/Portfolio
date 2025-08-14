@@ -1,0 +1,633 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio of [Your Name], showcasing projects, skills, and experience.">
+    <title>Eyob Samuel – Web Developer</title>
+    
+    <!-- Open Graph / Twitter Meta Tags -->
+    <meta property="og:title" content="Eyob Samuel – Web Developer">
+    <meta property="og:description" content="Professional portfolio of Eyob Samuel">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourportfolio.com">
+    <!-- TODO: Replace with your actual domain -->
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+    <!-- TODO: Add your favicon to assets folder -->
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Eyob Samuel",
+      "jobTitle": "Web Developer",
+      "url": "https://yourportfolio.com",
+      "sameAs": [
+        "https://github.com/eyobsamuel-prog",
+        "https://linkedin.com/in/eyoba-samuel-06174837a"
+      ]
+    }
+    </script>
+    <!-- TODO: Update schema with your personal information -->
+</head>
+<body>
+    <!-- Skip to Content Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">Eyob Samuel</a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
+                    <li class="nav__item"><a href="#education" class="nav__link">Education</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle dark mode">
+                <span class="theme-toggle__icon"></span>
+            </button>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+    
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Hi, I'm <span class="highlight">Eyob Samuel</span></h1>
+                    <h2 class="hero__subtitle">Web Developer</h2>
+                    <p class="hero__description">Building exceptional digital experiences with web development and UI/UX design skills based in Ethiopia. Specializing in e-commerce and responsive websites.</p>
+                    <!-- TODO: Customize the hero description -->
+                    <div class="hero__cta">
+                        <a href="assets/[yourname]-CV.pdf" class="btn btn--primary" download>Download CV</a>
+                        <!-- TODO: Add your CV to assets folder and update filename -->
+                        <a href="#contact" class="btn btn--secondary">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero__social">
+                    <a href="https://github.com/eyobsamuel-prog" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/eyoba-samuel-06174837a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="mailto:eyobasamuel64@gmail.com" aria-label="Email">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path d="M22 4H2C.9 4 0 4.9 0 6v12c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-10 7L2 8V6l10 7 10-7v2z"/></svg>
+                    </a>
+                    <!-- TODO: Update social links with your actual profiles -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Section -->
+        <section id="about" class="section about">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">About Me</h2>
+                    <p class="section__subtitle">Get to know me better</p>
+                </div>
+                <div class="about__content">
+                    <div class="about__text">
+                        <h3 class="about__heading">Who am I?</h3>
+                        <p>I am a frontend developer specializing in creating clean, responsive, and interactive web interfaces. Skilled in HTML5, CSS3, and JavaScript (ES6+), I build websites and web apps that deliver seamless user experiences across all devices. I’m experienced with Vue.js frameworks, CSS framework like Bootstrap, and tools such as Git for version control.</p>
+                        <p>When I'm not coding, you can find me Student.</p>
+                        <!-- TODO: Customize about me text -->
+                    </div>
+                    <div class="about__skills">
+                        <h3 class="about__heading">My Skills</h3>
+                        <div class="skills-grid">
+                            <div class="skill">
+                                <div class="skill__info">
+                                    <span class="skill__name">HTML5</span>
+                                    <span class="skill__level">95%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill__info">
+                                    <span class="skill__name">CSS3</span>
+                                    <span class="skill__level">90%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill__info">
+                                    <span class="skill__name">JavaScript</span>
+                                    <span class="skill__level">85%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill__info">
+                                    <span class="skill__name">Bootsrap</span>
+                                    <span class="skill__level">80%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 80%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill__info">
+                                    <span class="skill__name">UI/UX Design</span>
+                                    <span class="skill__level">75%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 75%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill__info">
+                                    <span class="skill__name">Vue.js</span>
+                                    <span class="skill__level">70%</span>
+                                </div>
+                                <div class="skill__bar">
+                                    <div class="skill__progress" style="width: 70%;"></div>
+                                </div>
+                            </div>
+                            <!-- TODO: Update skills with your actual skills and proficiency levels -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Projects Section -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">My Projects</h2>
+                    <p class="section__subtitle">A selection of my recent work</p>
+                </div>
+                <div class="projects__filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                    <button class="filter-btn" data-filter="react">React</button>
+                    <!-- TODO: Add more filters as needed -->
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="javascript">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/seed/project1/800/600" alt="Project 1 Screenshot" loading="lazy">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">E-Commerce Dashboard</h3>
+                            <div class="project-card__tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                            </div>
+                            <p class="project-card__description">A comprehensive dashboard for e-commerce businesses to track sales, inventory, and customer data in real-time.</p>
+                            <div class="project-card__links">
+                                <a href="#" class="btn btn--small btn--primary" target="_blank">Live Demo</a>
+                                <a href="#" class="btn btn--small btn--secondary" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="html-css">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/seed/project2/800/600" alt="Project 2 Screenshot" loading="lazy">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Portfolio Template</h3>
+                            <div class="project-card__tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Responsive</span>
+                            </div>
+                            <p class="project-card__description">A clean, modern portfolio template for creatives and developers, with dark mode and smooth animations.</p>
+                            <div class="project-card__links">
+                                <a href="#" class="btn btn--small btn--primary" target="_blank">Live Demo</a>
+                                <a href="#" class="btn btn--small btn--secondary" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="javascript">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/seed/project3/800/600" alt="Project 3 Screenshot" loading="lazy">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Weather App</h3>
+                            <div class="project-card__tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">API</span>
+                                <span class="tag">Geolocation</span>
+                            </div>
+                            <p class="project-card__description">A weather application that provides real-time forecasts using geolocation and weather API integration.</p>
+                            <div class="project-card__links">
+                                <a href="#" class="btn btn--small btn--primary" target="_blank">Live Demo</a>
+                                <a href="#" class="btn btn--small btn--secondary" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="project-card" data-category="react">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/seed/project4/800/600" alt="Project 4 Screenshot" loading="lazy">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Task Management App</h3>
+                            <div class="project-card__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Redux</span>
+                                <span class="tag">Firebase</span>
+                            </div>
+                            <p class="project-card__description">A collaborative task management application with drag-and-drop functionality and real-time updates.</p>
+                            <div class="project-card__links">
+                                <a href="#" class="btn btn--small btn--primary" target="_blank">Live Demo</a>
+                                <a href="#" class="btn btn--small btn--secondary" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5 -->
+                    <div class="project-card" data-category="html-css">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/seed/project5/800/600" alt="Project 5 Screenshot" loading="lazy">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Restaurant Website</h3>
+                            <div class="project-card__tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">Accessibility</span>
+                            </div>
+                            <p class="project-card__description">An accessible restaurant website with online reservation system and menu display.</p>
+                            <div class="project-card__links">
+                                <a href="#" class="btn btn--small btn--primary" target="_blank">Live Demo</a>
+                                <a href="#" class="btn btn--small btn--secondary" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 6 -->
+                    <div class="project-card" data-category="react">
+                        <div class="project-card__image">
+                            <img src="https://picsum.photos/seed/project6/800/600" alt="Project 6 Screenshot" loading="lazy">
+                        </div>
+                        <div class="project-card__content">
+                            <h3 class="project-card__title">Fitness Tracker</h3>
+                            <div class="project-card__tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Chart.js</span>
+                                <span class="tag">Local Storage</span>
+                            </div>
+                            <p class="project-card__description">A personal fitness tracker that records workouts, tracks progress, and visualizes data with interactive charts.</p>
+                            <div class="project-card__links">
+                                <a href="#" class="btn btn--small btn--primary" target="_blank">Live Demo</a>
+                                <a href="#" class="btn btn--small btn--secondary" target="_blank">Source Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- TODO: Replace project details with your actual projects -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Experience Section -->
+        <section id="experience" class="section experience">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Work Experience</h2>
+                    <p class="section__subtitle">My professional journey</p>
+                </div>
+                <div class="timeline">
+                    <!-- Experience 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-item__header">
+                            <h3 class="timeline-item__title">Senior Front-End Developer</h3>
+                            <span class="timeline-item__date">2024 - Present</span>
+                        </div>
+                        <div class="timeline-item__company">Tech Solutions Inc.</div>
+                        <div class="timeline-item__content">
+                            <ul>
+                                <li>Led a team of 5 developers to rebuild the company's flagship product, resulting in a 40% improvement in performance.</li>
+                                <li>Implemented a design system that reduced development time by 30% and improved UI consistency across products.</li>
+                                <li>Mentored junior developers, conducting weekly code reviews and training sessions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-item__header">
+                            <h3 class="timeline-item__title">Front-End Developer</h3>
+                            <span class="timeline-item__date">2023 - 2024</span>
+                        </div>
+                        <div class="timeline-item__company">Digital Creative Agency</div>
+                        <div class="timeline-item__content">
+                            <ul>
+                                <li>Developed over 20 responsive websites for clients across various industries, with a focus on accessibility and performance.</li>
+                                <li>Collaborated with designers to implement pixel-perfect UIs while ensuring maintainable code structure.</li>
+                                <li>Introduced modern JavaScript practices that reduced bugs by 25% and improved code quality.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Experience 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-item__header">
+                            <h3 class="timeline-item__title">Junior Web Developer</h3>
+                            <span class="timeline-item__date">2022 - 2023</span>
+                        </div>
+                        <div class="timeline-item__company">Startup Ventures</div>
+                        <div class="timeline-item__content">
+                            <ul>
+                                <li>Built and maintained company website and internal tools using HTML, CSS, and JavaScript.</li>
+                                <li>Assisted in the development of a SaaS product that grew to 10,000+ users.</li>
+                                <li>Participated in agile development processes and weekly sprint planning.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- TODO: Replace experience details with your actual work history -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Education Section -->
+        <section id="education" class="section education">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Education & Certificates</h2>
+                    <p class="section__subtitle">My learning journey</p>
+                </div>
+                <div class="education-grid">
+                    <!-- Education 1 -->
+                    <div class="education-card">
+                        <div class="education-card__header">
+                            <h3 class="education-card__title">Front-End Development & Computer Science Learning</h3>
+                            <span class="education-card__date">2020 - 2022</span>
+                        </div>
+                        <div class="education-card__institution">Self-Learning / Online Courses</div>
+                        <div class="education-card__description">
+                            <p>Completed free online courses in HTML, CSS, JavaScript, and Bootsrap. Earned certificates from platforms like Udacity.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Education 2 -->
+                    <div class="education-card">
+                        <div class="education-card__header">
+                            <h3 class="education-card__title">Advanced Front-End Development</h3>
+                            <span class="education-card__date">2025</span>
+                        </div>
+                        <div class="education-card__institution">Online Coding Academy</div>
+                        <div class="education-card__description">
+                            <p>Mastered modern JavaScript frameworks, state management, and performance optimization techniques.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Education 3 -->
+                    <div class="education-card">
+                        <div class="education-card__header">
+                            <h3 class="education-card__title">UX Design Certification</h3>
+                            <span class="education-card__date">2024</span>
+                        </div>
+                        <div class="education-card__institution">Design Institute</div>
+                        <div class="education-card__description">
+                            <p>Learned user research methodologies, prototyping, and usability testing principles.</p>
+                        </div>
+                    </div>
+                    <!-- TODO: Replace education details with your actual credentials -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section testimonials">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Testimonials</h2>
+                    <p class="section__subtitle">What people say about my work</p>
+                </div>
+                <div class="testimonials-grid">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__content">
+                            <p>"Working with Eyob Samuel was an absolute pleasure. Their attention to detail and problem-solving skills transformed our project beyond expectations. The delivered solution was not only visually stunning but also highly performant."</p>
+                        </div>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__author-info">
+                                <h4>Felimona W</h4>
+                                <p>Product Manager</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__content">
+                            <p>"Eyob Samuel brought our vision to life with exceptional skill. Their ability to understand complex requirements and translate them into elegant solutions is remarkable. I would recommend them without hesitation."</p>
+                        </div>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__author-info">
+                                <h4>Esubalew G</h4>
+                                <p>CEO</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-card__content">
+                            <p>"As a team lead, I've worked with many developers, but Eyob Samuel stands out for their professionalism, technical expertise, and collaborative spirit. They consistently deliver high-quality work on time."</p>
+                        </div>
+                        <div class="testimonial-card__author">
+                            <div class="testimonial-card__author-info">
+                                <h4>Sisay T</h4>
+                                <p>Engineering Lead, Digital Agency</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- TODO: Replace testimonials with real client/colleague feedback -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Blog Section -->
+        <section id="blog" class="section blog">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Blog & Notes</h2>
+                    <p class="section__subtitle">My thoughts and writings</p>
+                </div>
+                <div class="blog-grid">
+                    <!-- Blog Post 1 -->
+                    <article class="blog-card">
+                        <div class="blog-card__image">
+                            <img src="https://picsum.photos/seed/blog1/800/600" alt="Blog post image" loading="lazy">
+                        </div>
+                        <div class="blog-card__content">
+                            <time datetime="2023-05-15" class="blog-card__date">May 15, 2023</time>
+                            <h3 class="blog-card__title">The Future of Responsive Design</h3>
+                            <p class="blog-card__excerpt">Exploring emerging techniques and technologies that are shaping the next generation of responsive web experiences, from container queries to adaptive interfaces.</p>
+                            <a href="#" class="blog-card__link">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 2 -->
+                    <article class="blog-card">
+                        <div class="blog-card__image">
+                            <img src="https://picsum.photos/seed/blog2/800/600" alt="Blog post image" loading="lazy">
+                        </div>
+                        <div class="blog-card__content">
+                            <time datetime="2023-03-22" class="blog-card__date">March 22, 2023</time>
+                            <h3 class="blog-card__title">JavaScript Performance Optimization</h3>
+                            <p class="blog-card__excerpt">Practical strategies to improve your JavaScript performance, from bundle splitting to efficient rendering patterns and memory management.</p>
+                            <a href="#" class="blog-card__link">Read More</a>
+                        </div>
+                    </article>
+                    
+                    <!-- Blog Post 3 -->
+                    <article class="blog-card">
+                        <div class="blog-card__image">
+                            <img src="https://picsum.photos/seed/blog3/800/600" alt="Blog post image" loading="lazy">
+                        </div>
+                        <div class="blog-card__content">
+                            <time datetime="2023-01-10" class="blog-card__date">January 10, 2023</time>
+                            <h3 class="blog-card__title">Design Systems for Developers</h3>
+                            <p class="blog-card__excerpt">A guide to implementing and maintaining design systems from a developer's perspective, covering tokens, components, and documentation.</p>
+                            <a href="#" class="blog-card__link">Read More</a>
+                        </div>
+                    </article>
+                    <!-- TODO: Replace blog posts with your actual writings or remove section -->
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Get In Touch</h2>
+                    <p class="section__subtitle">Let's work together</p>
+                </div>
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <h3 class="contact__heading">Contact Information</h3>
+                        <p>Feel free to reach out if you're looking for a developer, have a question, or just want to connect.</p>
+                        <ul class="contact__list">
+                            <li class="contact__item">
+                                <svg class="contact__icon" viewBox="0 0 24 24"><path d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l-12-9.725v15.438h24v-15.438l-12 9.725z"/></svg>
+                                <span>eyobasamuel64@gmail.com</span>
+                                <!-- TODO: Update with your email -->
+                            </li>
+                            <li class="contact__item">
+                                <svg class="contact__icon" viewBox="0 0 24 24"><path d="M17.707 12.293a.999.999 0 0 0-1.414 0l-1.594 1.594c-.739-.22-2.118-.72-2.992-1.594s-1.374-2.253-1.594-2.992l1.594-1.594a.999.999 0 0 0 0-1.414l-4-4a.999.999 0 0 0-1.414 0l-3.318 3.318a.999.999 0 0 0-.251.421c-1.67 5.33.426 9.706 3.251 12.531 2.825 2.825 7.201 4.921 12.531 3.251a.999.999 0 0 0 .421-.251l3.318-3.318a.999.999 0 0 0 0-1.414l-4-4z"/></svg>
+                                <span>+251979412788</span>
+                                <!-- TODO: Update with your phone number -->
+                            </li>
+                            <li class="contact__item">
+                                <svg class="contact__icon" viewBox="0 0 24 24"><path d="M12 2c3.196 0 6 2.618 6 5.602 0 3.093-2.493 7.132-6 12.661-3.507-5.529-6-9.568-6-12.661 0-2.984 2.804-5.602 6-5.602m0-2c-4.198 0-8 3.403-8 7.602 0 4.198 3.469 9.21 8 16.398 4.531-7.188 8-12.2 8-16.398 0-4.199-3.801-7.602-8-7.602zm0 11c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z"/></svg>
+                                <span>Maya City, Ethiopia</span>
+                                <!-- TODO: Update with your location -->
+                            </li>
+                        </ul>
+                    </div>
+                    <form id="contact-form"  class="contact__form" action="https://formspree.io/f/mdkdbryo" method="POST">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Your Name</label>
+                            <input type="text" id="name" name="name" class="form-input" required>
+                            <div class="error-message" id="name-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Your Email</label>
+                            <input type="email" id="email" name="email" class="form-input" required>
+                            <div class="error-message" id="email-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Your Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-textarea" required></textarea>
+                            <div class="error-message" id="message-error"></div>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Send Message</button>
+                        <div id="form-success" class="form-success">Thank you! Your message has been sent.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <a href="#" class="logo">Eyob Samuel</a>
+                    <p>Creating digital experiences that matter.</p>
+                    <!-- TODO: Update footer tagline -->
+                </div>
+                <div class="footer__links">
+                    <h3 class="footer__heading">Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer__social">
+                    <h3 class="footer__heading">Connect</h3>
+                    <div class="social-links">
+                        <a href="https://github.com/eyobsamuel-prog" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                        </a>
+                        <a href="https://linkedin.com/in/eyoba-samuel-06174837a" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg class="social-icon" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                        <a href="mailto:eyobasamuel64@gmail.com" aria-label="Email">
+                            <svg class="social-icon" viewBox="0 0 24 24"><path d="M22 4H2C.9 4 0 4.9 0 6v12c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-10 7L2 8V6l10 7 10-7v2z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; <span id="current-year">2023</span> Eyob Samuel. All rights reserved.</p>
+                <!-- TODO: Update copyright with your name -->
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24"><path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z"/></svg>
+    </button>
+    
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+</body>
+</html>
